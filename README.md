@@ -2,7 +2,7 @@
 
 # Matthew Haddad
 
-**Firmware Engineer Intern @ Western Digital**  
+**Embedded Software Engineer**  
 Computer Science · UC Irvine · March 2027
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-334155?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/haddadmf)
@@ -11,12 +11,15 @@ Computer Science · UC Irvine · March 2027
 
 ---
 
-### About
+### About me
 
-I work at the intersection of hardware and software, with interests in firmware, embedded systems, computer vision, and machine learning.
+Hey! I'm Matt, a computer science student at UC Irvine graduating in March 2027. I enjoy building software close to the hardware, understanding how systems work under the hood, and finding ways to make code cleaner and more efficient.
 
-- **Western Digital** — HDD firmware development in C++.
-- **Applied Medical** — Previously developed deep learning pipelines for surgical phase recognition.
+I'm currently working on HDD firmware at **Western Digital**, primarily in C++. My work involves improving firmware architecture, reducing dependencies, and making subsystem-level testing easier.
+
+Previously, I worked at **Applied Medical**, where I developed computer vision and deep learning pipelines for surgical phase recognition using Python, CNNs, and LSTMs.
+
+I'm especially interested in embedded systems, low-level programming, computer vision, and machine learning. I'm always looking to learn something new and build things along the way.
 
 ### Technologies
 
