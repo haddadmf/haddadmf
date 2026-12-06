@@ -3,7 +3,7 @@
 # Matthew Haddad
 
 **Embedded Software Engineer**  
-Computer Science · UC Irvine · March 2027
+Computer Science · UC Irvine
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-334155?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/haddadmf)
 
