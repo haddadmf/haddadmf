@@ -13,7 +13,7 @@ Computer Science · UC Irvine
 
 ### About me
 
-Hey! I'm Matt, a computer science student at UC Irvine graduating in March 2027. I enjoy building software close to the hardware, understanding how systems work under the hood, and finding ways to make code cleaner and more efficient.
+I'm a computer science student at UC Irvine graduating in March 2027. I enjoy building software close to the hardware, understanding how systems work under the hood, and finding ways to make code cleaner and more efficient.
 
 I'm currently working on HDD firmware at **Western Digital**, primarily in C++. My work involves improving firmware architecture, reducing dependencies, and making subsystem-level testing easier.
 
